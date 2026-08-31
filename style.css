@@ -4,9 +4,18 @@
     --glaucous: #5D7C9F;
     --powder-blue: #A9B6C4;
     --vanilla:#ECE690;
+    --glaucous-dark: #435f7e;
 
     --font-titulo: 'Gravitas One', cursive;
     --font-texto: 'Overlock', sans-serif;
+}
+.hover-pop {
+    transition: transform 0.25s ease;
+    cursor: pointer;
+}
+
+.hover-pop:hover {
+    transform: scale(1.08);
 }
 
 body{
@@ -23,9 +32,11 @@ header {
     padding: 20px 40px;
     background-color: var(--dark-green);
     border-bottom: 5px solid var(--moss-green);
+    position: relative;
+    overflow: visible;
 }
 
-.logo {
+.logo-text {
     font-family: var(--font-titulo);
     color: var(--vanilla);
     font-size: 1.8rem;
@@ -50,4 +61,43 @@ nav a {
 
 nav a:hover {
     color: var(--moss-green);
+}
+
+.hero {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    align-items: flex-start;
+}
+
+.avatar-frame {
+    width: 220px;
+    height: 220px;
+    background-color: var(--powder-blue);
+    border: 6px solid var(--glaucous);
+    flex-shrink: 0;
+}
+
+.intro-box {
+    background-color: var(--glaucous);
+    border: 6px solid var(--glaucous-dark);
+    padding: 30px;
+    flex-grow: 1;
+    color: var(--vanilla);
+}
+
+.intro-box h1 {
+    font-family: var(--font-titulo);
+    font-size: 2.5rem;
+    margin-top: 0;
+}
+
+.intro-box p {
+    font-family: var(--font-texto);
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.star {
+    color: var(--vanilla);
 }
