@@ -1,0 +1,53 @@
+:root {
+    --dark-green: #243C2C;
+    --moss-green: #7A9543;
+    --glaucous: #5D7C9F;
+    --powder-blue: #A9B6C4;
+    --vanilla:#ECE690;
+
+    --font-titulo: 'Gravitas One', cursive;
+    --font-texto: 'Overlock', sans-serif;
+}
+
+body{
+    margin: 0;
+    font-family: var(--font-texto);
+    background-color: var(--vanilla);
+    color: var(--dark-green);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--dark-green);
+    border-bottom: 5px solid var(--moss-green);
+}
+
+.logo {
+    font-family: var(--font-titulo);
+    color: var(--vanilla);
+    font-size: 1.8rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    font-family: var(--font-texto);
+    text-decoration: none;
+    color: var(--vanilla);
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--moss-green);
+}
